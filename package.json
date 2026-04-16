@@ -1,0 +1,26 @@
+{
+  "name": "wechat-skill",
+  "version": "1.0.0",
+  "description": "微信公众号抓取 MCP Server - 可在 Claude 中直接使用",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node server.js"
+  },
+  "keywords": [
+    "wechat",
+    "mcp",
+    "claude",
+    "crawler"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "bin": {
+    "wechat-skill": "./server.js"
+  }
+}
